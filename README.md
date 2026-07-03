@@ -15,3 +15,7 @@ A responsive landing page built using HTML and CSS.
 
 Author
 Daisy-dev22 
+
+
+#images 
+images should be inserted in a folder titled images for them to display
